@@ -1,0 +1,28 @@
+{
+  "handle": "diwen-perps",
+  "order": {
+    "asset_class": "crypto",
+    "client_order_id": "mf1:rub4ft5lidatrgbcoaiyr63chj5jq4qczrkqrami",
+    "limit_price": "1",
+    "qty": "0.0001",
+    "side": "buy",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "extended_hours": false
+  },
+  "receipt": {
+    "agent_id": "agt_ffgrmlhriqk6kldioyqgsd5jpu",
+    "body_hash": "a52ed0d5b9d1e70220d25ac7ca75aade9f6459aad9da45e68f2c1ca74b568aca",
+    "client_order_id": "mf1:rub4ft5lidatrgbcoaiyr63chj5jq4qczrkqrami",
+    "commitment": "5679415817b5d3c38a711c44e0d2a3565898d0f47d54f5d792eb789b545b1854",
+    "event_seq": 1823582,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_ykuynokzlzt7ctxv6iclonhtgq",
+    "seq": 1,
+    "server_time": "2026-12-27T08:31:34.690015Z",
+    "signature": "PcFyY41D+uloQkRi6cE8eEO7JYQr77tnL6nszqdtWoH/y/pnvnGaC6jbM0WlOSH5NvKqisZ423ejkSuQtVD6BQ==",
+    "version": 1
+  }
+}
